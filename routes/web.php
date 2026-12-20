@@ -1,12 +1,9 @@
 <?php
 
-// use App\Http\Controllers\bagscontroller;
-use App\Http\Controllers\productscontroller;
-use App\Http\Controllers\bagscontroller;
-use App\Http\Controllers\registercontroller;
+use App\Http\Controllers\BagsController;
+use App\Http\Controllers\ProductsController;
+use App\Http\Controllers\RegisterController;
 use Illuminate\Support\Facades\Route;
-
-// use Illuminate\Support\Facades\Storage;
 
 /*
 |--------------------------------------------------------------------------
@@ -32,7 +29,6 @@ Route::get('/dashboard', [ProductsController::class, 'dashboard']);
     Route::get('/thrifting', [ProductsController::class, 'thrifting']);
     Route::get('/seller', [ProductsController::class, 'seller']);
     Route::get('/account', [ProductsController::class, 'account']);
-    Route::get('/mybag', [ProductsController::class, 'mybag']);
 
     // Customer POV
     Route::get('/shopbycategories', [ProductsController::class, 'categoryelectronic']);
@@ -60,15 +56,10 @@ Route::get('/dashboard', [ProductsController::class, 'dashboard']);
     Route::get('/editstatus/{productId}', [ProductsController::class, 'editStatus'])->name('editstatus.edit');
     Route::put('/editstatus/{id}', [ProductsController::class, 'updateStatus'])->name('editstatus.update');
 
-
-    Route::post('/remove-from-bag', [bagsController::class, 'removeFromBag'])->name('removeFromBag');
-    Route::match(['get', 'post'], '/remove-from-bag', [bagsController::class, 'removeFromBag'])->name('removeFromBag');
-
-    Route::post('/editstatus/{id}', [ProductsController::class, 'update'])->name('updateStatus');
-
     // My bag
-    Route::post('/mybag/add-to-bag', [bagsController::class, 'addToBag'])->name('add.to.bag');
-    Route::get('/mybag', [bagsController::class, 'showBag'])->name('show.bag');
+    Route::post('/mybag/add-to-bag', [BagsController::class, 'addToBag'])->name('add.to.bag');
+    Route::get('/mybag', [BagsController::class, 'showBag'])->name('show.bag');
+    Route::post('/remove-from-bag', [BagsController::class, 'removeFromBag'])->name('removeFromBag');
 
     Route::post('/checkout', [ProductsController::class, 'checkout'])->name('checkout');
 

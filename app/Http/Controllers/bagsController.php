@@ -1,40 +1,5 @@
 <?php
 
-// namespace App\Http\Controllers;
-
-// use App\Models\Bag;
-// use App\Models\Product;
-// use Illuminate\Http\Request;
-// use Illuminate\Support\Facades\Auth;
-
-// class BagsController extends Controller
-// {   
-
-//     public function addToBag(Request $request)
-//     {
-//         $productId = $request->input('product_id');
-
-//         $bagItems = session()->get('bagItems', []);
-
-//         if (!in_array($productId, $bagItems)) {
-//             $bagItems[] = $productId;
-//             session()->put('bagItems', $bagItems);
-//             return redirect()->back()->with('success', 'Produk ditambahkan ke dalam tas!');
-//         } else {
-//             return redirect()->back()->with('error', 'Produk sudah ada dalam tas belanja.');
-//         }
-//     }
-
-//     public function showBag()
-//     {
-//         $bagItems = session()->get('bagItems', []);
-
-//         $products = Product::whereIn('id', $bagItems)->get();
-
-//         return view('home.mybag', compact('products'));
-//     }
-
-
 namespace App\Http\Controllers;
 
 use App\Models\Bag;
