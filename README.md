@@ -1,4 +1,4 @@
-# Thrift E-Commerce Platform (Tugas Besar D3)
+# TelUFinds
 
 Aplikasi web e-commerce untuk jual-beli barang preloved/thrifting yang dibangun menggunakan **Laravel 10**, **Jetstream**, **Livewire 3**, dan **Tailwind CSS**.
 
@@ -28,8 +28,8 @@ Aplikasi web e-commerce untuk jual-beli barang preloved/thrifting yang dibangun 
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/username/TugasBesar-Kelompok-2.git
-cd TugasBesar-Kelompok-2
+git clone https://github.com/ayuwirasalindri/TelUFinds.git
+cd TelUFinds
 
 # 2. Install dependencies
 composer install

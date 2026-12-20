@@ -1,7 +1,7 @@
 {
-    "name": "laravel/laravel",
+    "name": "ayuwirasalindri/telufinds",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
+    "description": "TelUFinds - Thrift & Preloved E-Commerce Platform built with Laravel 10.",
     "keywords": ["laravel", "framework"],
     "license": "MIT",
     "require": {
